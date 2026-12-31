@@ -18,6 +18,7 @@ cask "souffle" do
   depends_on arch: :arm64
 
   app "Soufflé.app"
+  binary "#{appdir}/Soufflé.app/Contents/MacOS/souffle"
 
   zap trash: [
     "~/Library/Application Support/com.souffle.desktop",
