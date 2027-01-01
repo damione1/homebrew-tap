@@ -14,7 +14,7 @@ cask "souffle" do
 
   auto_updates true
 
-  depends_on macos: :ventura
+  depends_on macos: :sequoia
   depends_on arch: :arm64
 
   app "Soufflé.app"
