@@ -1,6 +1,6 @@
 cask "souffle" do
-  version "0.24.1"
-  sha256 "328bdb850bd07ee2f5d2e06db6def7b54484cf76af33ba107f8495f38918ac82"
+  version "0.25.0"
+  sha256 "eff288806044adc4616f727395fb7fa4fa3388a3be060ea1fa70b33e8442dff8"
 
   url "https://github.com/damione1/souffle/releases/download/v#{version}/Souffle.dmg"
   name "Soufflé"
